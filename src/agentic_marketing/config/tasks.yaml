@@ -1,0 +1,41 @@
+Domain_trends_and_competitive_intelligence:
+  description: >
+    1. Market Scanning: Using the domain identified in the previous step, identify
+    the top 5 emerging research trends and industry shifts for 2026 (e.g., GEO/AEO optimization,
+    first-party data transitions, or AI-first search behavior). 
+    2. Rival Mapping: Identify the top 3 direct competitors currently leading this domain. 
+    3. Operational Forensic: For each rival, analyze their "Mode of Operation." Specifically, 
+    identify their core marketing advantages (e.g., high-authority PR mentions, specialized AI 
+    toolsets, or community-driven content ecosystems).
+  expected_output: >
+    A comprehensive Market Intelligence Report in Markdown format containing:
+    Section 1: 2026 Domain Trends: A bulleted list of 5 high-impact research trends and industry shifts.
+    Section 2: Competitor Leaderboard: A table listing the Top 3 Rivals and their primary 'Mode of Operation.'
+    Section 3: Competitive Advantages: A deep-dive analysis of the specific strategic edges (tech,PR, 
+    or marketing) held by these rivals.
+    
+  agent: market_insights_analyst
+  
+technographic_lead_discovery_and_opportunity_auditing:
+  description: >
+      Your objective is to conduct a high-fidelity 'Digital Friction Audit' on potential leads within the {target_industry} sector to identify businesses suffering from 'The Innovation Lag.' Follow these calibrated steps:
+
+      1.Strategic Discovery: Use the Tavily Search tool to identify 20 B2B companies within the {target_industry} that fall into the mid-market bracket (typically 20-200 employees). Avoid global conglomerates and solo-practitioners.
+
+      2.Technographic Signal Analysis: For each company, perform a deep-scan of their digital infrastructure. Specifically, look for:
+
+         Lead Leaks: Presence of static 'Contact Us' forms without AI-driven instant response or intelligent routing.
+         Content Stagnation: Blog or resource sections that have not been updated in the last 6 months, indicating a failure in organic growth strategy.
+         Legacy Tooling: Evidence of old-school CRM or marketing stacks that lack native Generative AI integrations.
+
+      3.Friction Verification: Search for public 'pain signals' such as job postings for high-volume manual administrative roles or employee reviews on sites like Glassdoor mentioning 'outdated processes' or 'manual data entry' in the marketing department.
+
+      4.Data Structuring & Validation: Filter your findings down to the top 10 'High-Conviction Targets.' For each lead, produce a structured report including:
+
+        company_name: Official business name.
+        website_url: Verified homepage link.
+        innovation_gap_score: A rating (1-10) of how badly they need AI intervention.
+        primary_lead_leak: A 1-sentence description of where they are currently losing revenue (e.g., 'Static intake form with 24-hour response latency').
+
+  expected_output: "A clean, validated list of 10 prospects. Each prospect entry must be formatted as a structured object containing the company name, website, and a detailed 'Opportunity Hook' that identifies their specific efficiency gap. This output must be ready for database injection with a status of 'prospecting'."
+  agent: market_intelligence_strategist
